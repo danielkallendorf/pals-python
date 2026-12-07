@@ -7,4 +7,4 @@
 #
 # The first non-comment line is the pin: a full commit SHA of
 # https://github.com/pals-project/pals
-7ffec924f6109bebfb6a54196737ab48893a9a9f
+e1a6f8773447e528e701f535d2311abeb03b71d2
